@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+   <link rel="stylesheet" href="css1.css">
+</head>
+<body>
+
+    <div class="navbar">
+        <img src="download.png" alt="Netflix Logo">
+        
+        <div class="right-section">
+            <select id="language-selector">
+                <option value="en">English</option>
+                <option value="hi">हिन्दी</option>
+            </select>
+
+            <button onclick="signIn()">Sign In</button>
+        </div>
+    </div>
+
+    <script>
+        function signIn() {
+            alert("Redirecting to Sign In page...");
+            // window.location.href = "signin.html"; // Uncomment to redirect
+        }
+
+        document.getElementById('language-selector').addEventListener('change', function() {
+            alert(`Language changed to: ${this.value}`);
+        });
+    </script>
+
+</body>
+</html>

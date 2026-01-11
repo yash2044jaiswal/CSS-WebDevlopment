@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: linear-gradient(90deg,#ff3b3b,#ff6f61);
+    height: auto;
+    display: flex;
+    justify-content: center;
+}
+
+/* Animating the background */
+@keyframes gradientAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Container */
+.container {
+    text-align: center;
+    animation: fadeIn 2s ease-in-out;
+}
+
+.heading h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+/* Content Styles */
+.content {
+    font-size: 1.2rem;
+}
+
+/* Hover circle animation */
+.interactive-circle {
+    margin: 20px auto;
+    width: 100px;
+    height: 100px;
+    background-color: #fff;
+    border-radius: 50%;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.interactive-circle:hover {
+    transform: scale(1.2);
+    box-shadow: 0 0 50px rgba(255, 255, 255, 0.8);
+}
+
+/* Button Style */
+button {
+    background-color: #ff6f61;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 20px;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.1);
+    background-color: #ff3b3b;
+}
+
+/* Fade-In Effect */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Message Visibility */
+#message {
+    margin-top: 20px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+}
