@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Style Slider</title>
+    <link rel="stylesheet" href="css4.css">
+</head>
+<body>
+    <div class="slider-container">
+        <div id="background" class="background" style="background-image: url('bg1.jpg');"></div>
+
+        <div class="content-overlay">
+            <h1>Trending Movies</h1>
+            <div class="movie-slider">
+                <div class="movie" data-bg="bg1.jpg">
+                    <img src="https://plus.unsplash.com/premium_photo-1670275658563-450157cc6e34?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwyMHx8fGVufDB8fHx8fA%3D%3D" alt="Movie 1">
+                    <p>Movie 1</p>
+                </div>
+                <div class="movie" data-bg="bg2.jpg">
+                    <img src="https://plus.unsplash.com/premium_photo-1670275658563-450157cc6e34?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwyMHx8fGVufDB8fHx8fA%3D%3D" alt="Movie 2">
+                    <p>Movie 2</p>
+                </div>
+                <div class="movie" data-bg="bg3.jpg">
+                    <img src="https://plus.unsplash.com/premium_photo-1670275658563-450157cc6e34?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwyMHx8fGVufDB8fHx8fA%3D%3D" alt="Movie 3">
+                    <p>Movie 3</p>
+                </div>
+                <div class="movie" data-bg="bg4.jpg">
+                    <img src="https://plus.unsplash.com/premium_photo-1670275658563-450157cc6e34?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwyMHx8fGVufDB8fHx8fA%3D%3D" alt="Movie 4">
+                    <p>Movie 4</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const movies = document.querySelectorAll('.movie');
+        const background = document.getElementById('background');
+
+        movies.forEach(movie => {
+            movie.addEventListener('mouseenter', () => {
+                const bg = movie.getAttribute('data-bg');
+                background.style.backgroundImage = `url(${bg})`;
+            });
+        });
+    </script>
+</body>
+</html>

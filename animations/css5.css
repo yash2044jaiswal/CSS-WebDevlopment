@@ -1,0 +1,123 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: black;
+    color: white;
+}
+
+.container {
+    color: red;
+    background: url("https://plus.unsplash.com/premium_photo-1670275658563-450157cc6e34?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwyMHx8fGVufDB8fHx8fA%3D%3D") no-repeat center center/cover;
+    /* background-attachment: scroll;
+            filter: brightness(45px); 
+            justify-content: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;  */
+    width: 100%;
+    height: 100vh;
+    /* Full viewport height */
+    /* background-image: url('your-image.jpg'); */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.box1 {
+    background-size: contain;
+    display: flex;
+    padding: 10px 50px;
+}
+
+.movie-section {
+    padding: 0;
+}
+
+.movie-section h2 {
+    margin-left: 50px;
+}
+
+.movie-slider {
+    display: flex;
+    /* overflow-x: scroll; */
+    padding: 10px 50px;
+    background-size: cover;
+}
+
+.movie-slider img {
+    width: 200px;
+    margin-right: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    /* transition: transform 0.3s; */
+}
+
+.movie-slider img:hover {
+    transform: scale(1.1);
+}
+
+#yash {
+    height: 40px;
+    width: 130px;
+    background-color: transparent;
+    color: white;
+    border-radius: 4px;
+    margin-left: 70%;
+    margin-top: 2%;
+    font-size: 20px;
+}
+
+button {
+    color: white;
+    background-color: red;
+    height: 50px;
+    width: 120px;
+    margin-left: 1.5%;
+    margin-top: 2%;
+    font-size: 20px;
+}
+
+button:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+    background-color: #bf0505;
+    /* transition: transform 0.3s; */
+}
+
+input {
+    height: 78%;
+    width: 27%;
+    background: transparent;
+    color: white;
+    font-size: 23px;
+}
+
+.email {
+    text-align: center;
+}
+
+option {
+    background-color: black;
+}
+
+header {
+    background-color: transparent;
+    display: flex;
+    background-size: cover;
+}
+
+.box {
+    margin-top: -190px;
+    /* box-sizing: content-box; */
+    /* box-decoration-break: clone; */
+    /* transform-box: auto; */
+}
+
+.ya {
+    background-size: cover;
+    display: flex;
+    padding: 10px 50px;
+    margin-right: 250px;
+}

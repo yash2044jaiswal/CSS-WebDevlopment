@@ -1,0 +1,15 @@
+.sidebar{
+        width: 60%;
+        height: 100%;
+        background-color: #1877f2;
+        padding: 20px;
+        box-sizing: border-box;
+        color: #fff;
+        overflow: hidden;
+        border-radius: 5px 8px 3px;
+        transition: width .75s ease;
+    }
+    li{
+        list-style: none;
+        color: aliceblue;
+    }

@@ -1,0 +1,20 @@
+.container{
+            background-color: red;
+            height: 146px;
+        }
+        .box{
+            border: 2px solid black;
+            display: inline-block;
+            
+        }
+        
+        img:hover{
+            width: 146px;
+        }
+        img{
+            width: 346px;
+            /* transition-property: width;
+            transition-duration: 1s;
+            transition-timing-function: ease-in; */
+            transition: width 3s ease-out 1s ,hight 1s ease-in;
+        }
