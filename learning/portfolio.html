@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yash portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <a href="#" class="logo">Portfo<span>lio.</span></a>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Hi, I'm <span>Yash</span></h1>
+            <h3>Full Stack Developer</h3>
+            <p>Passionate about creating beautiful, interactive web experiences. From beginner projects to advanced applications, I love turning ideas into reality.</p>
+            <div class="btn-box">
+                <a href="#projects" class="btn">My Projects</a>
+                <a href="#contact" class="btn btn-outline">Hire Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="img2.jpg" alt="Profile Image">
+        </div>
+        <div class="about-content">
+            <h2>About <span>Me</span></h2>
+            <h3>From Beginner to Advanced Developer</h3>
+            <p>I started my coding journey 3 years ago with simple HTML/CSS projects. Since then, I've progressed through JavaScript frameworks, backend development, and complex full-stack applications. My portfolio showcases this evolution from foundational to advanced work.</p>
+            <div class="con" style="display: flex; gap: 4px;">
+                <div class="btn-box">
+                <a href="#" class="btn">Download CV</a>
+                </div>
+                <div class="btn-box">
+                <a href="#" class="btn">Download RESUME</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <h2>My <span>Skills</span></h2>
+        <div class="skills-container">
+            <div class="skill-box glass">
+                <i class="fab fa-html5"></i>
+                <h3>HTML5</h3>
+                <p>Semantic markup, accessibility, SEO optimization</p>
+            </div>
+            <div class="skill-box glass">
+                <i class="fab fa-css3-alt"></i>
+                <h3>CSS3</h3>
+                <p>Animations, responsive design, Flexbox/Grid</p>
+            </div>
+            <div class="skill-box glass">
+                <i class="fab fa-js"></i>
+                <h3>JavaScript</h3>
+                <p>ES6+, DOM manipulation, async programming</p>
+            </div>
+            <div class="skill-box glass">
+                <i class="fab fa-react"></i>
+                <h3>React</h3>
+                <p>Hooks, Context API, Redux, Next.js</p>
+            </div>
+            <div class="skill-box glass">
+                <i class="fab fa-node"></i>
+                <h3>Node.js</h3>
+                <p>Express, REST APIs, authentication</p>
+            </div>
+            <div class="skill-box glass">
+                <i class="fas fa-database"></i>
+                <h3>Databases</h3>
+                <p>MongoDB, PostgreSQL, Firebase</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <h2>My <span>Projects</span></h2>
+        <div class="project-filter">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="beginner">Beginner</button>
+            <button class="filter-btn" data-filter="intermediate">Intermediate</button>
+            <button class="filter-btn" data-filter="advanced">Advanced</button>
+        </div>
+        <div class="project-container">
+            <!-- Beginner Projects -->
+            <div class="project-box glass" data-category="beginner">
+                <img src="pro.webp" alt="Personal Blog">
+                <div class="project-layer">
+                    <h4>Personal Blog</h4>
+                    <p>My first project - a simple HTML/CSS blog</p>
+                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="project-box glass" data-category="beginner">
+                <img src="cal.avif" alt="Calculator">
+                <div class="project-layer">
+                    <h4>JS Calculator</h4>
+                    <p>Basic calculator with JavaScript functionality</p>
+                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            
+            <!-- Intermediate Projects -->
+            <div class="project-box glass" data-category="intermediate">
+                <img src="weather.jpg" alt="Weather App">
+                <div class="project-layer">
+                    <h4>Weather App</h4>
+                    <p>API integration with OpenWeatherMap</p>
+                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="project-box glass" data-category="intermediate">
+                <img src="e-comerce.jpg" alt="E-commerce">
+                <div class="project-layer">
+                    <h4>E-commerce Site</h4>
+                    <p>React-based product listing with cart</p>
+                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            
+            <!-- Advanced Projects -->
+            <div class="project-box glass" data-category="advanced">
+                <img src="chatbot.jpg" alt="AI Chatbot">
+                <div class="project-layer">
+                    <h4>AI Chatbot</h4>
+                    <p>NLP-powered chatbot with Python backend</p>
+                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="project-box glass" data-category="advanced">
+                <img src="social.jpg" alt="Social Media">
+                <div class="project-layer">
+                    <h4>Social Media App</h4>
+                    <p>Full-stack MERN application with auth</p>
+                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Contact <span>Me!</span></h2>
+        <form action="#">
+            <div class="input-box">
+                <input type="text" placeholder="Full Name">
+                <input type="email" placeholder="Email Address">
+            </div>
+            <div class="input-box">
+                <input type="tel" placeholder="Mobile Number">
+                <input type="text" placeholder="Email Subject">
+                <input type="text" placeholder="Your massage">
+                <input type="submit" value="Send Message" class="btn">
+            </div>
+            <!-- <textarea cols="30" rows="10" placeholder="Your Message"></textarea>
+            <input type="submit" value="Send Message" class="btn"> -->
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-social">
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+        <div class="footer-text">
+            <p>&copy; 2023 Portfolio. All Rights Reserved.</p>
+        </div>
+        <a href="#home" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+    </footer>
+
+    <script>
+        // Sticky Header
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            header.classList.toggle('scrolled', window.scrollY > 0);
+        });
+
+        // Project Filter
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const projectBoxes = document.querySelectorAll('.project-box');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterBtns.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                btn.classList.add('active');
+                
+                const filter = btn.getAttribute('data-filter');
+                
+                projectBoxes.forEach(box => {
+                    if (filter === 'all' || box.getAttribute('data-category') === filter) {
+                        box.style.display = 'block';
+                    } else {
+                        box.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Back to Top Button
+        const backToTopBtn = document.querySelector('.back-to-top');
+
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopBtn.classList.add('active');
+            } else {
+                backToTopBtn.classList.remove('active');
+            }
+        });
+
+        // Smooth Scrolling for Anchor Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Animate Elements on Scroll
+        const animateOnScroll = () => {
+            const elements = document.querySelectorAll('.skill-box, .project-box');
+            
+            elements.forEach(element => {
+                const elementPosition = element.getBoundingClientRect().top;
+                const screenPosition = window.innerHeight / 1.3;
+                
+                if (elementPosition < screenPosition) {
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                }
+            });
+        };
+
+        // Set initial state
+        document.querySelectorAll('.skill-box, .project-box').forEach(element => {
+            element.style.opacity = '0';
+            element.style.transform = 'translateY(50px)';
+            element.style.transition = 'all 0.5s ease';
+        });
+
+        window.addEventListener('scroll', animateOnScroll);
+        window.addEventListener('load', animateOnScroll);
+    </script>
+</body>
+</html>

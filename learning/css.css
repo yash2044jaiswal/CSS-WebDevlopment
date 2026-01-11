@@ -1,0 +1,23 @@
+.container{
+        height: 264px;
+        width: 100%;
+        background-color: blue;
+       float: right;
+       clear: both;
+        
+    }
+    .containe{
+        height: 64px;
+        width: 30%;
+        background-color: rgb(65, 112, 59);
+    }
+    .box2{
+        height: 64px;
+        width: 20%;
+        background-color: rgb(206, 24, 151);
+    }
+    .box3{
+        height: 64px;
+        width: 20%;
+        background-color: rgb(231, 36, 10);
+    }

@@ -1,0 +1,55 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #e0f7fa, #b2ebf2);
+            /* Light background */
+            color: #333;
+            line-height: 1.6;
+        }
+
+nav ul {
+            list-style: none;
+            display: none;
+            /* Initially hidden */
+            flex-direction: column;
+            position: absolute;
+            top: 60px;
+            /* Adjust based on your nav height */
+            left: 0;
+            background-color: #00bcd4;
+            /* Darker green for the menu */
+            width: 100%;
+            z-index: 10;
+            transition: width 0.3s ease;
+            /* Add transition for width */
+        }
+
+        nav ul.show {
+            display: flex;
+            width: 200px;
+            /* Reduced width when shown */
+        }
+
+        nav li {
+            margin: 0;
+            padding: 0.5rem 1rem;
+            text-align: left;
+            /* Align menu items to the left */
+        }
+
+        nav li a {
+            color: white;
+            text-decoration: none;
+            display: block;
+            padding: 0.5rem 0;
+            border-radius: 0;
+        }
+
+        nav li a:hover {
+            background-color: rgba(56, 221, 50, 0.1);
+        }
